@@ -1,0 +1,22 @@
+config_version=5
+
+[application]
+config/name="기울어진 수로 | Tilted Waterway"
+run/main_scene="res://main.tscn"
+config/icon="res://assets/icon.svg"
+boot_splash/image="res://assets/icon.png"
+boot_splash/bg_color=Color(0.082, 0.216, 0.239, 1)
+config/features=PackedStringArray("4.4", "GL Compatibility")
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=900
+window/stretch/mode="disabled"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+
+[filesystem]
+import/blender/enabled=false

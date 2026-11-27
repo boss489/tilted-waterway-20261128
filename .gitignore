@@ -1,0 +1,11 @@
+.godot/
+*.import
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*secret*
+docs/mobile-check.png
